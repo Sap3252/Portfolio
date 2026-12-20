@@ -91,7 +91,7 @@
   .lead b { color: var(--ink); font-weight: 600; }
 
   /* Proyectos */
-  .prj + .prj { margin-top: 2.4mm; padding-top: 2.4mm; border-top: 0.6pt dashed var(--line); }
+  .prj + .prj { margin-top: 2.2mm; padding-top: 2.2mm; border-top: 0.6pt dashed var(--line); }
   .prj-top {
     display: flex; justify-content: space-between; gap: 8px;
     font: 500 6.4pt/1.3 var(--mono); letter-spacing: 0.14em; text-transform: uppercase;
@@ -100,9 +100,9 @@
   .prj-top .tag { color: var(--green); text-align: right; }
   h3 { margin: 1.2mm 0 0.8mm; font: 600 9.4pt/1.3 var(--sans); color: var(--ink); }
   .tech { margin-top: 1.2mm; font: 400 6.9pt/1.45 var(--mono); color: var(--muted); }
+  .hack { margin-top: 0.8mm; }
+  .hack a { color: var(--violet); font-weight: 600; }
   .link { display: inline-block; margin-top: 0.8mm; font: 500 6.9pt/1.4 var(--mono); color: var(--violet); }
-
-  .xp-when { font: 500 6.4pt/1.3 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); }
 
   /* Formación */
   .edu + .edu { margin-top: 3mm; }
@@ -177,25 +177,25 @@
         <div class="prj">
           <div class="prj-top"><span>PRJ_01</span><span class="tag">Proyecto integrador · Título de Analista</span></div>
           <h3>Sistema de Gestión - Electrotech</h3>
-          <p>Relevamiento de requerimientos, análisis funcional y diseño del modelo de datos. Implementación con MySQL: consultas, validación y control de consistencia de datos con SQL, y pruebas funcionales sobre los módulos del sistema.</p>
+          <p>Relevamiento de requerimientos, análisis funcional y modelo de datos; implementación con MySQL, validación de datos con SQL y pruebas funcionales.</p>
           <p class="tech">Next.js · React · TypeScript · Tailwind CSS · shadcn/ui · MySQL · JWT</p>
           <a class="link" href="https://github.com/Sap3252/electrotech-v2">github.com/Sap3252/electrotech-v2 ↗</a>
         </div>
 
         <div class="prj">
-          <div class="prj-top"><span>PRJ_02</span><span class="tag">XXVIII WICC 2026 · Paper y póster #16335</span></div>
-          <h3>Prótesis robótica basada en visión computacional y arquitectura distribuida</h3>
-          <p>Prótesis de mano impresa en 3D que replica gestos en tiempo real. Una red neuronal detecta 21 puntos clave de la mano y un ESP32 NodeMCU controla los servos: 90% de detección y 4,2 ms de latencia de punta a punta. Trabajo en equipo presentado en congreso.</p>
-          <p class="tech">ESP32 NodeMCU · Visión computacional&nbsp;(CNN) · UART · PWM · Impresión&nbsp;3D</p>
-          <a class="link" href="https://wicc2026.uai.edu.ar/posters-procesamiento_se%C3%B1ales.html">wicc2026.uai.edu.ar · Galería de pósters ↗</a>
+          <div class="prj-top"><span>PRJ_02</span><span class="tag">Trabajo final · Metodologías y Desarrollos Web</span></div>
+          <h3>ColeRadar</h3>
+          <p>App de colectivos de Rosario hecha de a dos, con arribos en tiempo real y un asistente con IA. A mi cargo: backend, autenticación, transporte, agente y deploy.</p>
+          <p class="tech">React · TypeScript · Express · MongoDB · Claude API · Zod · Leaflet</p>
+          <a class="link" href="https://cole-radar.vercel.app">cole-radar.vercel.app ↗</a>
         </div>
 
         <div class="prj">
-          <div class="prj-top"><span>PRJ_03</span><span class="tag">Proyecto final · Desarrollo y Arquitecturas Web</span></div>
-          <h3>Futboller</h3>
-          <p>Juego web al estilo Wordle para adivinar un jugador de fútbol consumiendo la API de la cátedra: autocompletado, tres dificultades, puntaje por tiempo e historial de partidas.</p>
-          <p class="tech">HTML5 · CSS3 · JavaScript · Fetch API · LocalStorage</p>
-          <a class="link" href="https://sap3252.github.io/Futboller-Passerini/">sap3252.github.io/Futboller-Passerini ↗</a>
+          <div class="prj-top"><span>PRJ_03</span><span class="tag">XXVIII WICC 2026 · Paper y póster #16335</span></div>
+          <h3>Prótesis robótica basada en visión computacional y arquitectura distribuida</h3>
+          <p>Prótesis de mano impresa en 3D que replica gestos en tiempo real. Una red neuronal detecta 21 puntos clave de la mano y un ESP32 NodeMCU controla los servos: 90% de detección y 4,2 ms de latencia total. En equipo, presentado en congreso.</p>
+          <p class="tech">ESP32 NodeMCU · Visión computacional&nbsp;(CNN) · UART · PWM · Impresión&nbsp;3D</p>
+          <a class="link" href="https://wicc2026.uai.edu.ar/posters-procesamiento_se%C3%B1ales.html">wicc2026.uai.edu.ar · Galería de pósters ↗</a>
         </div>
 
         <div class="prj">
@@ -205,13 +205,19 @@
           <p class="tech">MongoDB · Node.js · Express · TypeScript · React · Vite · JWT · Cloudinary</p>
           <a class="link" href="https://weblink-45tw.onrender.com">weblink-45tw.onrender.com ↗</a>
         </div>
+
+        <div class="prj">
+          <div class="prj-top"><span>Hackatones</span><span class="tag">2026</span></div>
+          <p class="hack"><a href="https://cofre-ten-sigma.vercel.app">Cofre ↗</a> (Supabase Builder Day): .env de equipo cifrado de punta a punta, en un día.</p>
+          <p class="hack"><a href="https://github.com/f-tbl/mandragora">Mandrágora ↗</a> (ALEPH, en equipo): diagnóstico de cultivos con IA a partir de fotos.</p>
+        </div>
       </section>
 
       <section>
         <h2><i>03</i>Experiencia</h2>
-        <p class="xp-when">Durante estudios secundarios</p>
-        <h3>Pasantía administrativa — Top Colors SRL</h3>
-        <p>Tareas administrativas: carga, facturación, organización y control de información en planillas de cálculo.</p>
+        <div class="prj-top"><span>Top Colors SRL</span><span class="tag">Durante estudios secundarios</span></div>
+        <h3>Pasantía administrativa</h3>
+        <p>Carga, facturación, organización y control de información en planillas de cálculo.</p>
       </section>
     </main>
 
@@ -240,10 +246,10 @@
           <div><dt><i>01</i>Lenguajes</dt><dd>C · C++ · C# · JavaScript · TypeScript <em>(intermedio)</em> · Python <em>(básico)</em></dd></div>
           <div><dt><i>02</i>Frontend &amp; UI</dt><dd>React · Next.js · Vite · Tailwind CSS · shadcn/ui</dd></div>
           <div><dt><i>03</i>Backend &amp; Cloud</dt><dd>Node.js · Express · Cloudinary</dd></div>
-          <div><dt><i>04</i>Bases de datos</dt><dd>SQL Server <em>(intermedio)</em> · MySQL · MongoDB · DBeaver</dd></div>
+          <div><dt><i>04</i>Bases de datos</dt><dd>SQL Server <em>(intermedio)</em> · MySQL · MongoDB · Supabase · DBeaver</dd></div>
           <div><dt><i>05</i>APIs &amp; Testing</dt><dd>APIs REST · JSON · Postman · Testing funcional</dd></div>
           <div><dt><i>06</i>Herramientas</dt><dd>Excel · Word · Google Workspace · UAI&nbsp;Case</dd></div>
-          <div><dt><i>07</i>IA &amp; Workflow</dt><dd>Claude · Gemini · ChatGPT · NotebookLM · Git · GitHub</dd></div>
+          <div><dt><i>07</i>IA &amp; Workflow</dt><dd>Claude API · Claude · Gemini · ChatGPT · NotebookLM · Git · GitHub</dd></div>
           <div><dt><i>08</i>Robótica &amp; IoT</dt><dd>ESP32 NodeMCU · Visión computacional · UART&nbsp;/&nbsp;PWM · Impresión&nbsp;3D</dd></div>
         </dl>
       </section>
