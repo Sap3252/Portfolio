@@ -289,6 +289,11 @@ h3.display { font-size: 19px; }
 .badge.hot { border-color: color-mix(in srgb, var(--accent) 50%, transparent); color: var(--accent); }
 
 .project h3 { margin-bottom: 8px; }
+/* Logo del proyecto a la derecha del nombre. tile: íconos con fondo propio, llevan un borde fino para no perderse en la tarjeta */
+.has-logo { display: flex; align-items: center; gap: 12px; }
+.project-logo { flex: none; width: 30px; height: 30px; object-fit: contain; }
+.project-logo.tile { border-radius: 7px; box-shadow: 0 0 0 1px var(--line-2); }
+[data-theme="light"] .on-dark, [data-theme="dark"] .on-light { display: none; }
 .project > p { margin: 0; color: var(--muted); }
 
 .bullets { display: grid; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
