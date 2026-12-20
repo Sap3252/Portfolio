@@ -185,6 +185,66 @@
             <p class="project-hint">La demo usa el plan gratuito de Render: la primera carga puede tardar un minuto.</p>
           </div>
         </article>
+
+        <article class="project">
+          <div class="project-meta">
+            <span>PRJ_05</span>
+            <span class="badge">Trabajo final · Metodologías y Desarrollos Web</span>
+          </div>
+          <h3 class="display">ColeRadar</h3>
+          <p>App para los colectivos de Rosario: arribos en tiempo real, recorridos, cómo llegar y desvíos del día, con un asistente de IA. Hecha de a dos.</p>
+          <ul class="bullets">
+            <li>Mi parte: backend y autenticación, líneas, paradas y arribos, avisos y desvíos, el agente del asistente y el deploy.</li>
+            <li>El asistente usa Claude con herramientas: cada horario, línea o desvío sale de datos reales, nunca del texto del modelo.</li>
+            <li>Claude arma borradores de avisos con los desvíos que publica el Ente de la Movilidad, y un administrador los revisa antes de publicarlos.</li>
+            <li>Los mismos esquemas Zod validan los formularios, los pedidos al servidor y las herramientas del asistente. API documentada con Swagger.</li>
+          </ul>
+          <div class="tags"><span>React</span><span>TypeScript</span><span>Express</span><span>MongoDB</span><span>Claude API</span><span>Better Auth</span><span>Zod</span><span>Leaflet</span><span>Tailwind CSS</span></div>
+          <div class="project-links">
+            <a class="project-link" href="https://cole-radar.vercel.app" target="_blank" rel="noopener"><i class="ri-play-circle-line" aria-hidden="true"></i>Ver demo<i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+            <a class="project-link" href="https://github.com/Sap3252/ColeRadar" target="_blank" rel="noopener"><i class="ri-github-line" aria-hidden="true"></i>Repositorio<i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+            <p class="project-hint">El servidor usa el plan gratuito de Render: los avisos y el asistente pueden tardar un minuto en responder la primera vez.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-meta">
+            <span>PRJ_06</span>
+            <span class="badge hot">Hackatón · Supabase Builder Day 2026</span>
+          </div>
+          <h3 class="display">Cofre</h3>
+          <p>El archivo .env compartido de un equipo, cifrado en el navegador: el servidor solo guarda texto ilegible. Construido en un día.</p>
+          <ul class="bullets">
+            <li>Cifrado de punta a punta con AES-256-GCM. La clave del equipo se reparte con un esquema híbrido post-cuántico (ML-KEM-768 + X25519).</li>
+            <li>Roles de dueño, editor y lector que impone la base de datos con Row Level Security, no solo la interfaz.</li>
+            <li>Invitaciones de un solo uso, confirmadas comparando una huella de emojis, y cambios en vivo para todo el equipo.</li>
+            <li>Tests del cifrado y de los permisos de la base. Interfaz en español, inglés y portugués.</li>
+          </ul>
+          <div class="tags"><span>React</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>WebCrypto</span><span>Vite</span><span>Vitest</span></div>
+          <div class="project-links">
+            <a class="project-link" href="https://cofre-ten-sigma.vercel.app" target="_blank" rel="noopener"><i class="ri-play-circle-line" aria-hidden="true"></i>Ver demo<i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+            <a class="project-link" href="https://github.com/Sap3252/cofre" target="_blank" rel="noopener"><i class="ri-github-line" aria-hidden="true"></i>Repositorio<i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+            <p class="project-hint">El botón «Probar la demo» entra con una cuenta de ejemplo, sin registrarse.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-meta">
+            <span>PRJ_07</span>
+            <span class="badge hot">Hackatón · En equipo</span>
+          </div>
+          <h3 class="display">Mandrágora</h3>
+          <p>Asistente con IA que diagnostica enfermedades, plagas y carencias en soja, maíz, trigo y vid a partir de fotos y síntomas, y recomienda el manejo.</p>
+          <ul class="bullets">
+            <li>Diagnóstico por etapas: Claude describe lo que ve sin hipótesis previas, el código preselecciona candidatos del catálogo y recién ahí se diagnostica.</li>
+            <li>Las recomendaciones usan solo productos con un uso registrado para ese problema y ese cultivo.</li>
+            <li>Mi aporte en el código: los datos de temperatura y humedad que favorecen cada problema, en el catálogo de soja y en el diagnóstico.</li>
+          </ul>
+          <div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>MongoDB</span><span>Claude API</span><span>Zod</span><span>Tailwind CSS</span></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/f-tbl/mandragora" target="_blank" rel="noopener"><i class="ri-github-line" aria-hidden="true"></i>Repositorio<i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+          </div>
+        </article>
       </div>
     </section>
 
