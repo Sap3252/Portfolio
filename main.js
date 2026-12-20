@@ -43,14 +43,15 @@ if (subjects) {
   }
 }
 
-// Aparición de secciones al hacer scroll
+// Aparición de secciones al hacer scroll. Se mide contra la pantalla y no contra la sección:
+// con un porcentaje de la sección, las más altas que la pantalla podrían no aparecer nunca en celular.
 const reveal = new IntersectionObserver(entries => {
   for (const entry of entries) {
     if (!entry.isIntersecting) continue;
     entry.target.classList.add('in');
     reveal.unobserve(entry.target);
   }
-}, { threshold: 0.12 });
+}, { rootMargin: '0px 0px -12% 0px' });
 document.querySelectorAll('.reveal').forEach(el => reveal.observe(el));
 
 // Resalta en la barra superior la sección visible
